@@ -61,6 +61,8 @@ zap.store is mainly concerned with the following models:
  - `ReleaseArtifactSet` (release) (NIP-51, kind 30063)
  - `Application` (app) (NIP-XX, kind 32267)
 
+![uml](https://github.com/zapstore/zapstore/assets/126621043/b6610e8d-582a-48ee-8515-f03678f5c065)
+
 ### `FileMetadata`
 
 ```jsonc
