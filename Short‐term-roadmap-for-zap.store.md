@@ -158,8 +158,13 @@ From github: `content`, `url`
     ["name", "Mutiny Wallet"],
     // Short app description (About on github)
     ["description", "The frontend for Mutiny Wallet"],
-    // Icon URL (can also use `thumb`)
-    ["image", "https://relay.zap.store/b330211ba1de4a81500c02d195e964f91.jpg"],
+    // Icon URL
+    ["icon", "https://relay.zap.store/b330211ba1de4a81500c02d195e964f91.jpg"],
+    // One or more images (typically for screenshots, can be videos too)
+    ["image", "https://relay.zap.store/4a81500c02d195e964f91b330211ba1de.jpg"],
+    ["image", "https://relay.zap.store/c02d195e964f91b330211ba1de4a81500.jpg"],
+    // Cover image
+    ["cover", "https://relay.zap.store/e964f91b330211ba1de4a81500c02d195.jpg"],
     // Source repository from where this artifact was derived
     // (value can also be a pointer to a NIP-34 kind 30617 repository: 30617:<base-repo-owner-pubkey>:<base-repo-id>)
     ["repository", "https://github.com/MutinyWallet/mutiny-web"],
