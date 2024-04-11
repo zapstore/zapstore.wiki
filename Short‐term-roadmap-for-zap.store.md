@@ -177,11 +177,11 @@ From github: `content`, `url`
 
 #### sources for event creation
 
-From APK contents: `name`, `d`, `image`
+From APK contents: `d`, `icon`
 
-From github: `name`, `description`, `url`
+From github: `description`, `content`
 
-From arguments to fetcher: `repository`, `p`, `zap`
+From arguments to fetcher: `name`, `image`, `cover`, `repository`, `p`, `zap`
 
 ## Appendix B - NIP-69: Linked Crytographic Identities
 
