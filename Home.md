@@ -1,1 +1,1 @@
-Welcome to the zapstore wiki!
+[Roadmap](https://github.com/zapstore/zapstore/wiki/Short%E2%80%90term-roadmap-for-zap.store)
