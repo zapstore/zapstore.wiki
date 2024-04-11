@@ -1,5 +1,3 @@
-# Short-term roadmap for zap.store
-
   - Goal for `0.1.0`: **Make zap.store a viable replacement for Obtainium (for the average nostrich)**
   - Goal for `0.2.0`: **Allow users to log in and zap apps**
 
