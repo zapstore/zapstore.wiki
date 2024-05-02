@@ -66,7 +66,7 @@ This is the metadata tied directly with the asset via hash, i.e. the APK
 
 ## Release event
 
-This event represents a release and points to the metadata above
+This event represents a release and points to the kind 1063s (`e` tags) and an app (`a` tag)
 
 ```jsonc
 {
@@ -84,6 +84,10 @@ This event represents a release and points to the metadata above
         [
             "url",
             "https://github.com/MutinyWallet/mutiny-web/releases/tag/v0.6.4"
+        ],
+        [
+            "a",
+            "32267:78ce6faa72264387284e647ba6938995735ec8c7d5c5a65737e55130f026307d:com.mutinywallet.mutinywallet"
         ],
         [
             "e",
